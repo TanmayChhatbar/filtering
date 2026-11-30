@@ -1,1 +1,4 @@
 *.asv
+/fig_*/*.png
+/fig_*/*.mp4
+/fig_*/*.txt

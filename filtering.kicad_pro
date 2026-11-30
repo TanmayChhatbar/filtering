@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 2.875,
+          "width": 1.299998
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -84,7 +84,7 @@
         "annular_width": "error",
         "clearance": "error",
         "connection_width": "warning",
-        "copper_edge_clearance": "error",
+        "copper_edge_clearance": "warning",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
         "creepage": "error",
@@ -120,7 +120,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
@@ -703,7 +703,7 @@
         "uuid": "4d205d4b-87da-405c-b46c-eb9a69fc995b"
       }
     ],
-    "used_designators": "U2-3,C1/R3,R1-15,J1-3,J5-13,#PWR9-10,#PWR12,#PWR16-27,R3/C1-2,C2,C5-6,SW1,D1-5",
+    "used_designators": "C7,J14-18,R16-21",
     "variants": []
   },
   "sheets": [
